@@ -1,0 +1,101 @@
+body{
+    overflow: hidden;
+    height: 100vh;
+    background-image: url("./images/MacBook Pro 14_ - 1.png");
+    background-size: cover;
+
+    background-color: aquamarine;
+      font-family: "Baloo 2", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.block{
+    width: 800px;
+    height: auto;
+    display: flex;
+    margin: 0 auto;
+    /* align-items: center; */
+    
+}
+
+.To_Do__wrapper{
+    margin: 0 auto;
+    display: flex; 
+    flex-direction: column; 
+    align-items:center;
+    gap: 30px;
+
+    .Todo_title{
+        width: fit-content;
+        border-radius: 85px;
+        padding: 4px 32px;
+        background-color: #D9D9D9;
+        /* background: linear-gradient();
+        filter: blur(); */
+        /* background:transparent; */
+        fill: #D9D9D9;
+
+        h1{
+            background: linear-gradient(to right, #C4564D, #864B49);
+            
+            background-clip: text; 
+            color: transparent;
+              font-size: 64px;         /* some browsers */
+
+        }
+    }
+
+    .add_task_block{
+        display: flex;
+        align-items:center;
+        
+
+        .task_input{
+        
+            width: 100%;
+            height: 80px;
+            font-size: 42px;
+            border-radius: 85px;
+            border: none;
+            background-color: #D9D9D9;
+            padding: 16px;
+            
+        }
+    }
+
+    .tasks{
+        width: 100%;
+
+        .task{
+            margin: 16px 0px;
+            display: flex;
+            justify-content: space-between;
+            align-items:center;            
+            border-radius: 85px;
+            border: 1px solid #d2d2d1;
+            padding: 16px 36px;
+            p{
+                font-size: 40px;
+                color:#fff;
+    
+            }
+            .task_buttons{
+                input[type="checkbox"]{
+                    width: 35px;
+                    height: 42px;
+                    
+                }
+            }
+        }
+    }
+
+}
+
+.hide{
+    display: none;
+}
